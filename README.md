@@ -42,6 +42,18 @@ I build machine learning, forecasting and optimization systems, from first look 
 
 ---
 
+### 🚀 Featured Project
+
+**[Hotel Demand Forecasting & Dynamic Pricing](https://github.com/amanjad504/hotel-demand-pricing)**: an end-to-end revenue-management pipeline on public hotel booking data.
+
+- 📈 **Demand forecast** from on-the-books booking pace (LightGBM): **5.2% WAPE** at 30 days ahead, vs. 11.1% for the industry-standard pickup method, with conformal prediction intervals
+- ❌ **Cancellation model** with strict leakage control: **ROC AUC 0.865**
+- 💰 **Capacity-aware pricing optimizer** that discounts quiet nights and raises prices on sell-out nights, with an honest treatment of price-elasticity endogeneity
+
+`Python` · `LightGBM` · `scikit-learn` · `statsmodels` · `SciPy`
+
+---
+
 ### 📫 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aman%20Kumar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-kumar-3b8970147/)
