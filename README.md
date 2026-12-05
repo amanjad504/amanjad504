@@ -42,14 +42,6 @@ I build machine learning, forecasting and optimization systems, from first look 
 
 ---
 
-### 📂 Projects
-
-- [**cluster_for_district**](https://github.com/amanjad504/cluster_for_district): COVID-19 risk assessment for Indian districts (M.Tech project, ISI Kolkata)
-
-*More projects coming soon.*
-
----
-
 ### 📫 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aman%20Kumar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-kumar-3b8970147/)
